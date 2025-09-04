@@ -32,6 +32,9 @@ namespace ConsoleApp1
             Console.WriteLine($"la suma de {a} + {b} ={suma}");
 
 
+            E1secuencial EJ1 = new E1secuencial();
+            EJ1.areatriangulo();
+
             //Pausar para mostrar Resultados 
             Console.ReadKey();
         }
